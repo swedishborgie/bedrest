@@ -1,5 +1,15 @@
 # BedREST
 
+> **⚠️ Archived — use [bedrest-esp32](https://github.com/swedishborgie/bedrest-esp32) instead.**
+>
+> This Node.js REST service is no longer maintained. Its functionality has been
+> ported to a dedicated ESP32-S3 firmware project that controls the same beds
+> over Bluetooth LE and exposes them via **MQTT** with automatic **Home
+> Assistant** discovery — no computer required. The new project includes
+> over-the-air updates, a captive-portal setup wizard, and motion safety nets.
+>
+> **New home: <https://github.com/swedishborgie/bedrest-esp32>**
+
 A nodejs based REST service for controlling a Reverie MotionSIGNATURE adjustable
 bed foundation equipped with a Bluetooth LE controller.
 
